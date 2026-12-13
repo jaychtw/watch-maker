@@ -1,0 +1,4 @@
+.DS_Store
+*.blend[0-9]*
+studio/Watchmaker.html
+__pycache__/
